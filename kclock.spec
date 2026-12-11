@@ -68,6 +68,7 @@ Clock applet for Plasma Mobile
 %{_datadir}/metainfo/org.kde.kclock.appdata.xml
 %{_sysconfdir}/xdg/autostart/org.kde.kclockd-autostart.desktop
 %{_datadir}/knotifications6/kclockd.notifyrc
+%{_datadir}/config.kcfg/kclockdsettings.kcfg
 %{_datadir}/plasma/plasmoids/org.kde.plasma.kclock_1x2
 %{_datadir}/dbus-1/interfaces/org.kde.kclockd.*.xml
 %{_datadir}/dbus-1/services/org.kde.kclockd.service
